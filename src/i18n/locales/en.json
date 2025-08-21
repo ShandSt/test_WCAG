@@ -1,0 +1,23 @@
+{
+    "title": "Accessible Web Page",
+    "description": "This is a simple web page with accessibility features, multilingual support, and responsive design. It demonstrates modern web development best practices including WCAG 2.1 compliance.",
+    "buttons": {
+        "moreInfo": "More Info",
+        "speak": "Speak Text",
+        "close": "Close"
+    },
+    "modal": {
+        "title": "Additional Information",
+        "content": "This web page was built with accessibility in mind. It includes keyboard navigation support, proper ARIA labels, high contrast colors for better readability, and text-to-speech functionality. The page supports both English and Arabic languages with proper RTL (Right-to-Left) text direction for Arabic content."
+    },
+    "language": {
+        "switch": "Switch Language",
+        "english": "English",
+        "arabic": "Arabic"
+    },
+    "accessibility": {
+        "skipToContent": "Skip to main content",
+        "languageSelector": "Language selector",
+        "modalClose": "Close modal dialog"
+    }
+}
